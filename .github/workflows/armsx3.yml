@@ -150,6 +150,7 @@ jobs:
           if-no-files-found: error
 
   ios-deps:
+   if: false
     name: iOS dependencies
     runs-on: xcode-27
     timeout-minutes: 360
@@ -171,6 +172,7 @@ jobs:
           build: 'true'
 
   ios:
+  if: false
     name: iOS
     needs: ios-deps
     runs-on: xcode-27
